@@ -1,0 +1,146 @@
+{
+    "formatted_address": "4573 Capitola Ave, San Jose, CA 95111, USA",
+    "formatted_phone_number": "(408) 360-8071",
+    "geometry": {
+        "location": {
+            "lat": 37.2748383,
+            "lng": -121.8187246
+        },
+        "viewport": {
+            "northeast": {
+                "lat": 37.2761733302915,
+                "lng": -121.8172525197085
+            },
+            "southwest": {
+                "lat": 37.2734753697085,
+                "lng": -121.8199504802915
+            }
+        }
+    },
+    "name": "Almaden Valley Window Washing",
+    "opening_hours": {
+        "open_now": false,
+        "periods": [
+            {
+                "close": {
+                    "day": 1,
+                    "time": "1700"
+                },
+                "open": {
+                    "day": 1,
+                    "time": "0800"
+                }
+            },
+            {
+                "close": {
+                    "day": 2,
+                    "time": "1730"
+                },
+                "open": {
+                    "day": 2,
+                    "time": "0800"
+                }
+            },
+            {
+                "close": {
+                    "day": 3,
+                    "time": "1700"
+                },
+                "open": {
+                    "day": 3,
+                    "time": "0800"
+                }
+            },
+            {
+                "close": {
+                    "day": 4,
+                    "time": "1700"
+                },
+                "open": {
+                    "day": 4,
+                    "time": "0800"
+                }
+            },
+            {
+                "close": {
+                    "day": 5,
+                    "time": "1700"
+                },
+                "open": {
+                    "day": 5,
+                    "time": "0800"
+                }
+            },
+            {
+                "close": {
+                    "day": 6,
+                    "time": "1700"
+                },
+                "open": {
+                    "day": 6,
+                    "time": "0800"
+                }
+            }
+        ],
+        "weekday_text": [
+            "Monday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+            "Tuesday: 8:00\u202fAM\u2009\u2013\u20095:30\u202fPM",
+            "Wednesday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+            "Thursday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+            "Friday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+            "Saturday: 8:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+            "Sunday: Closed"
+        ]
+    },
+    "rating": 4,
+    "reviews": [
+        {
+            "author_name": "Danielle Drew",
+            "author_url": "https://www.google.com/maps/contrib/113560758804459572152/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWiaTI2SvDSCsEaLpVPOrtBBDmGIzxIg52WpJ0URY-88_XlDkBFRg=s128-c0x00000000-cc-rp-mo-ba4",
+            "rating": 5,
+            "relative_time_description": "2 years ago",
+            "text": "I was referred to AVWW by a family member who has used thier services for years. I contacted then to have Bill come out to do window washing as well as an assortment of tasks around the house (installing, fixing, hanging, etc). Bill has been outstanding - he is very thorough in evaluating the issues, makes high quality recommendations for how to do things, and accomplishes everything quickly. Definitely planning on having him come out again, and highly recommend his work.",
+            "time": 1686080792,
+            "translated": false
+        },
+        {
+            "author_name": "laura spencer",
+            "author_url": "https://www.google.com/maps/contrib/112472305392711537216/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIfXppHt3ZHe7ilkRqx0Hl8mmZmY2gAnybmNEvSF67OiY9CHQ=s128-c0x00000000-cc-rp-mo",
+            "rating": 5,
+            "relative_time_description": "5 years ago",
+            "text": "Out of the 3 companies I called Bill was the only on who called me back same day.  Came out that day and did a quote for cleaning our windows.  Was very happy with the quote that was less than I was expecting.  Booked a appointment for next day at 8.  A nice young man came on time and did a wonderful job.  Our windows had not been done in 10 years professionally.  We have a huge glass sun room and  a two story with lots of windows.  Every window, window track and screen was done squeaky clean.  The young man was polite and very professional. I will definitely use Almaden valley window washing again and recommend them to friends.  Thank you(:",
+            "time": 1600386606,
+            "translated": false
+        },
+        {
+            "author_name": "Swany",
+            "author_url": "https://www.google.com/maps/contrib/108807048268124435265/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJa2hgSZgSgj6MTDiFWwXaxmTKb-zolReulTImAf_a9hJLO=s128-c0x00000000-cc-rp-mo-ba2",
+            "rating": 1,
+            "relative_time_description": "a year ago",
+            "text": "If you can\u2019t even manage return a phone message left on your system, you rate less than 1 star. I don\u2019t want to give you my money and I question how your service would be.",
+            "time": 1718157283,
+            "translated": false
+        },
+        {
+            "author_name": "Pat Otero",
+            "author_url": "https://www.google.com/maps/contrib/110491090896201715158/reviews",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX8DiW7u1844_O2shopOiz25SRI84aXkbKJtAgWVKa5r7z7GD-M=s128-c0x00000000-cc-rp-mo-ba2",
+            "rating": 5,
+            "relative_time_description": "5 years ago",
+            "text": "",
+            "time": 1577476813,
+            "translated": false
+        }
+    ],
+    "user_ratings_total": 4,
+    "business_type": "service"
+}

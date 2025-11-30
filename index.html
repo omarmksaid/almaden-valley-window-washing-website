@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Almaden Valley Window Washing - Auto Repair & Service</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="sticky-nav">
+  <div class="nav-container">
+    <span class="nav-logo">Almaden Valley Window Washing</span>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeNav()">Home</a></li>
+      <li><a href="#services" onclick="closeNav()">Services</a></li>
+      <li><a href="#about" onclick="closeNav()">About</a></li>
+      <li><a href="#gallery" onclick="closeNav()">Gallery</a></li>
+      <li><a href="#reviews" onclick="closeNav()">Reviews</a></li>
+      <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="home" class="hero auto-hero">
+  <h1>Almaden Valley Window Washing</h1>
+  <p class="tagline">Professional Window Cleaning Service Services</p>
+  <p>4573 Capitola Ave, San Jose, CA 95111, USA</p>
+  <p class="phone">(408) 360-8071</p>
+</header>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+<div class="services-wrapper">
+  <div class="services-headers desktop-only">
+<div class="service-header" onclick="toggleService('service1')"><h3>Residential Services <span class="arrow">▼</span></h3></div>
+<div class="service-header" onclick="toggleService('service2')"><h3>Commercial Services <span class="arrow">▼</span></h3></div>
+<div class="service-header" onclick="toggleService('service3')"><h3>Specialty Services <span class="arrow">▼</span></h3></div>
+<div class="service-header" onclick="toggleService('service4')"><h3>Seasonal Services <span class="arrow">▼</span></h3></div>
+  </div>
+  
+<div class="service-details desktop-details" id="service1">
+<div class="detail-tile"><h4>Interior Window Cleaning</h4><p>Thorough cleaning of interior windows and sills</p></div>
+<div class="detail-tile"><h4>Exterior Window Cleaning</h4><p>Professional cleaning of exterior windows, including hard-to-reach areas</p></div>
+<div class="detail-tile"><h4>Screen Cleaning</h4><p>Cleaning and maintenance of window screens for optimal visibility</p></div>
+</div>
+<div class="service-details desktop-details" id="service2">
+<div class="detail-tile"><h4>Office Window Cleaning</h4><p>Regular window cleaning services tailored for office buildings</p></div>
+<div class="detail-tile"><h4>Storefront Cleaning</h4><p>Cleaning of commercial storefront windows to enhance visibility and appeal</p></div>
+<div class="detail-tile"><h4>High-Rise Window Cleaning</h4><p>Specialized cleaning services for high-rise buildings using safety equipment</p></div>
+</div>
+<div class="service-details desktop-details" id="service3">
+<div class="detail-tile"><h4>Post-Construction Cleaning</h4><p>Removal of dust and debris from windows after construction or renovation</p></div>
+<div class="detail-tile"><h4>Solar Panel Cleaning</h4><p>Cleaning of solar panels to ensure maximum efficiency</p></div>
+<div class="detail-tile"><h4>Gutter Cleaning</h4><p>Cleaning and maintenance of gutters to prevent water damage and blockages</p></div>
+</div>
+<div class="service-details desktop-details" id="service4">
+<div class="detail-tile"><h4>Spring Cleaning</h4><p>Comprehensive window cleaning as part of spring maintenance</p></div>
+<div class="detail-tile"><h4>Holiday Preparation</h4><p>Window cleaning services to prepare homes and businesses for the holiday season</p></div>
+<div class="detail-tile"><h4>Storm Preparation</h4><p>Pre-storm window cleaning and sealing to protect against debris and damage</p></div>
+</div>
+
+  <div class="mobile-services">
+<div class="service-category">
+<div class="service-header" onclick="toggleMobileService('service1-mobile')"><h3>Residential Services <span class="arrow">▼</span></h3></div>
+<div class="service-details" id="service1-mobile">
+<div class="detail-tile"><h4>Interior Window Cleaning</h4><p>Thorough cleaning of interior windows and sills</p></div>
+<div class="detail-tile"><h4>Exterior Window Cleaning</h4><p>Professional cleaning of exterior windows, including hard-to-reach areas</p></div>
+<div class="detail-tile"><h4>Screen Cleaning</h4><p>Cleaning and maintenance of window screens for optimal visibility</p></div>
+</div></div>
+<div class="service-category">
+<div class="service-header" onclick="toggleMobileService('service2-mobile')"><h3>Commercial Services <span class="arrow">▼</span></h3></div>
+<div class="service-details" id="service2-mobile">
+<div class="detail-tile"><h4>Office Window Cleaning</h4><p>Regular window cleaning services tailored for office buildings</p></div>
+<div class="detail-tile"><h4>Storefront Cleaning</h4><p>Cleaning of commercial storefront windows to enhance visibility and appeal</p></div>
+<div class="detail-tile"><h4>High-Rise Window Cleaning</h4><p>Specialized cleaning services for high-rise buildings using safety equipment</p></div>
+</div></div>
+<div class="service-category">
+<div class="service-header" onclick="toggleMobileService('service3-mobile')"><h3>Specialty Services <span class="arrow">▼</span></h3></div>
+<div class="service-details" id="service3-mobile">
+<div class="detail-tile"><h4>Post-Construction Cleaning</h4><p>Removal of dust and debris from windows after construction or renovation</p></div>
+<div class="detail-tile"><h4>Solar Panel Cleaning</h4><p>Cleaning of solar panels to ensure maximum efficiency</p></div>
+<div class="detail-tile"><h4>Gutter Cleaning</h4><p>Cleaning and maintenance of gutters to prevent water damage and blockages</p></div>
+</div></div>
+<div class="service-category">
+<div class="service-header" onclick="toggleMobileService('service4-mobile')"><h3>Seasonal Services <span class="arrow">▼</span></h3></div>
+<div class="service-details" id="service4-mobile">
+<div class="detail-tile"><h4>Spring Cleaning</h4><p>Comprehensive window cleaning as part of spring maintenance</p></div>
+<div class="detail-tile"><h4>Holiday Preparation</h4><p>Window cleaning services to prepare homes and businesses for the holiday season</p></div>
+<div class="detail-tile"><h4>Storm Preparation</h4><p>Pre-storm window cleaning and sealing to protect against debris and damage</p></div>
+</div></div>
+  </div>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="about-modal">
+<h2>About Us</h2>
+<p>At Almaden Valley Window Washing, we pride ourselves on delivering exceptional service with a personal touch. Our dedicated team, led by the experienced Bill, is committed to thorough evaluations and high-quality recommendations, ensuring your windows and home shine like never before. With prompt communication and a focus on customer satisfaction, we’re here to help you tackle all your window cleaning and home maintenance needs efficiently and professionally.</p>
+</div>
+</section>
+
+<section id="gallery" class="gallery">
+<h2>Our Work</h2>
+<div class="grid" id="gallery-grid">
+<img src="images/stock_0.jpg"/><img src="images/stock_1.jpg"/><img src="images/stock_2.jpg"/><img src="images/stock_3.jpg"/><img src="images/stock_4.jpg"/><img src="images/stock_5.jpg"/><img src="images/stock_6.jpg"/><img src="images/stock_7.jpg"/><img src="images/stock_8.jpg"/>
+</div>
+<button class="show-more-btn" id="showMoreBtn" onclick="toggleGallery()" style="display: none;">Show More</button>
+</section>
+
+<section id="reviews" class="reviews">
+<h2>Customer Reviews</h2>
+<div class="reviews-summary">
+<p>Customers consistently praise Almaden Valley Window Washing for their exceptional service, quick response times, and thorough, high-quality work. Many highlight the professionalism and politeness of their staff, particularly Bill, who not only delivers outstanding window cleaning but also provides valuable recommendations for various home tasks, making clients eager to recommend the service to others and book future appointments.</p>
+</div>
+<div class="reviews-grid">
+        <div class="review long">
+            <h3>Danielle Drew</h3>
+            <p>5 ⭐</p>
+            <p class="review-text">
+                <span class="review-short">I was referred to AVWW by a family member who has used thier services for years. I contacted then to have Bill come out to do window washing as well as an assortment of tasks around the house (install...</span>
+                <span class="review-full" style="display: none;">I was referred to AVWW by a family member who has used thier services for years. I contacted then to have Bill come out to do window washing as well as an assortment of tasks around the house (installing, fixing, hanging, etc). Bill has been outstanding - he is very thorough in evaluating the issues, makes high quality recommendations for how to do things, and accomplishes everything quickly. Definitely planning on having him come out again, and highly recommend his work.</span>
+                <button class="see-more-review" onclick="toggleReview(0)">See More</button>
+            </p>
+        </div>
+        
+        <div class="review long">
+            <h3>laura spencer</h3>
+            <p>5 ⭐</p>
+            <p class="review-text">
+                <span class="review-short">Out of the 3 companies I called Bill was the only on who called me back same day.  Came out that day and did a quote for cleaning our windows.  Was very happy with the quote that was less than I was e...</span>
+                <span class="review-full" style="display: none;">Out of the 3 companies I called Bill was the only on who called me back same day.  Came out that day and did a quote for cleaning our windows.  Was very happy with the quote that was less than I was expecting.  Booked a appointment for next day at 8.  A nice young man came on time and did a wonderful job.  Our windows had not been done in 10 years professionally.  We have a huge glass sun room and  a two story with lots of windows.  Every window, window track and screen was done squeaky clean.  The young man was polite and very professional. I will definitely use Almaden valley window washing again and recommend them to friends.  Thank you(:</span>
+                <button class="see-more-review" onclick="toggleReview(1)">See More</button>
+            </p>
+        </div>
+        
+        <div class="review">
+            <h3>Swany</h3>
+            <p>1 ⭐</p>
+            <p>If you can’t even manage return a phone message left on your system, you rate less than 1 star. I don’t want to give you my money and I question how your service would be.</p>
+        </div>
+        
+        <div class="review">
+            <h3>Pat Otero</h3>
+            <p>5 ⭐</p>
+            <p></p>
+        </div>
+        </div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<div class="contact-container">
+  <div class="contact-info">
+    <h3>Visit Our Shop</h3>
+    <p><strong>Address:</strong><br>4573 Capitola Ave, San Jose, CA 95111, USA</p>
+    <p><strong>Phone:</strong> (408) 360-8071</p>
+    
+    <div class="hours">
+      <h4>Operating Hours</h4>
+      <p>Monday: 8:00 AM – 5:00 PM</p><p>Tuesday: 8:00 AM – 5:30 PM</p><p>Wednesday: 8:00 AM – 5:00 PM</p><p>Thursday: 8:00 AM – 5:00 PM</p><p>Friday: 8:00 AM – 5:00 PM</p><p>Saturday: 8:00 AM – 5:00 PM</p><p>Sunday: Closed</p>
+    </div>
+  </div>
+  <div class="contact-form">
+    <h3>Get In Touch</h3>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+      </div>
+      <input type="email" placeholder="Email Address" required>
+      <input type="text" placeholder="Subject" required>
+      <textarea placeholder="Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+</section>
+
+<footer>
+<p>Almaden Valley Window Washing © All Rights Reserved</p>
+</footer>
+
+<script>
+function toggleNav() {
+  document.getElementById('navLinks').classList.toggle('active');
+}
+function closeNav() {
+  document.getElementById('navLinks').classList.remove('active');
+}
+function toggleService(serviceId) {
+  const allDetails = document.querySelectorAll('.desktop-details');
+  const allHeaders = document.querySelectorAll('.desktop-only .service-header');
+  const allArrows = document.querySelectorAll('.desktop-only .arrow');
+  
+  allDetails.forEach(detail => {
+    if (detail.id !== serviceId) {
+      detail.classList.remove('active');
+    }
+  });
+  
+  allHeaders.forEach(header => {
+    header.classList.remove('active');
+  });
+  
+  allArrows.forEach(arrow => {
+    arrow.style.transform = 'rotate(0deg)';
+  });
+  
+  const details = document.getElementById(serviceId);
+  const clickedHeader = event.target.closest('.service-header');
+  const clickedArrow = clickedHeader.querySelector('.arrow');
+  
+  details.classList.toggle('active');
+  
+  if (details.classList.contains('active')) {
+    clickedHeader.classList.add('active');
+    clickedArrow.style.transform = 'rotate(180deg)';
+  } else {
+    clickedHeader.classList.remove('active');
+    clickedArrow.style.transform = 'rotate(0deg)';
+  }
+}
+
+function toggleMobileService(serviceId) {
+  const details = document.getElementById(serviceId);
+  const clickedHeader = event.target.closest('.service-header');
+  const clickedArrow = clickedHeader.querySelector('.arrow');
+  
+  details.classList.toggle('active');
+  
+  if (details.classList.contains('active')) {
+    clickedArrow.style.transform = 'rotate(180deg)';
+  } else {
+    clickedArrow.style.transform = 'rotate(0deg)';
+  }
+}
+
+function toggleGallery() {
+  const grid = document.getElementById('gallery-grid');
+  const btn = document.getElementById('showMoreBtn');
+  
+  if (grid.classList.contains('collapsed')) {
+    grid.classList.remove('collapsed');
+    btn.textContent = 'Show Less';
+  } else {
+    grid.classList.add('collapsed');
+    btn.textContent = 'Show More';
+  }
+}
+
+function toggleReview(index) {
+  const review = document.querySelectorAll('.review')[index];
+  const shortText = review.querySelector('.review-short');
+  const fullText = review.querySelector('.review-full');
+  const button = review.querySelector('.see-more-review');
+  
+  if (fullText.style.display === 'none') {
+    shortText.style.display = 'none';
+    fullText.style.display = 'inline';
+    button.textContent = 'See Less';
+  } else {
+    shortText.style.display = 'inline';
+    fullText.style.display = 'none';
+    button.textContent = 'See More';
+  }
+}
+
+window.addEventListener('scroll', function() {
+  const nav = document.querySelector('.sticky-nav');
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+});
+
+window.addEventListener('load', function() {
+  if (window.innerWidth <= 768) {
+    const grid = document.getElementById('gallery-grid');
+    const btn = document.getElementById('showMoreBtn');
+    const images = grid.querySelectorAll('img');
+    
+    if (images.length > 2) {
+      grid.classList.add('collapsed');
+      btn.style.display = 'block';
+    }
+  }
+});
+</script>
+
+</body>
+</html>
